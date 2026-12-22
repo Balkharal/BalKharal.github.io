@@ -244,7 +244,7 @@ h3 {
 .skills dd { margin: 0; }
 
 .gallery-intro { max-width: 62ch; margin: 0 0 1rem; color: var(--muted); }
-#projects .gallery-intro { max-width: none; }
+#projects .gallery-intro { max-width: none; color: var(--ink); }
 .gallery-section { margin-top: 2.5rem; }
 .gallery-section h3 { font-size: 1.35rem; margin-bottom: 1rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
@@ -474,6 +474,7 @@ footer .updated { margin-top: 0.3rem; font-size: 0.85rem; }
 .pc-7 { --pc: #3949ab; }
 .pc-8 { --pc: #4d6b0f; }
 .pc-9 { --pc: #4a5d78; }
+.pc-10 { --pc: #9a3f12; }
 :root[data-dark="true"] .pc-1 { --pc: #8ab4f8; }
 :root[data-dark="true"] .pc-2 { --pc: #62d0dc; }
 :root[data-dark="true"] .pc-3 { --pc: #b9a4ff; }
@@ -483,6 +484,7 @@ footer .updated { margin-top: 0.3rem; font-size: 0.85rem; }
 :root[data-dark="true"] .pc-7 { --pc: #9fa8ff; }
 :root[data-dark="true"] .pc-8 { --pc: #b5e07a; }
 :root[data-dark="true"] .pc-9 { --pc: #a9bcd6; }
+:root[data-dark="true"] .pc-10 { --pc: #f0a27a; }
 .project { position: relative; overflow: hidden; padding-top: 0; border-top: 5px solid var(--pc, var(--link)); border-radius: 8px; background: var(--bg); transition: transform 0.2s, box-shadow 0.2s; }
 .project:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgb(0 0 0 / 0.10); }
 @media (prefers-reduced-motion: reduce) { .project, .project:hover { transform: none; transition: none; } }
@@ -708,6 +710,14 @@ footer {
           <p class="project-links"><a href="https://doi.org/10.63044/s25dev35" target="_blank" rel="noopener">Read the paper</a></p>
         </article>
         <article class="project pc-9">
+          <button type="button" class="project-img fit" aria-label="View larger image: Air-conditioning design of the restaurant with integrated energy recovery ventilators"><img src="projects/erv-design-with-erv.png" alt="Air-conditioning design of the restaurant with integrated energy recovery ventilators" loading="lazy"></button>
+          <h3>Energy recovery ventilation for a restaurant in Kathmandu</h3>
+          <p class="meta">Undergraduate seminar, Tribhuvan University, 2022</p>
+          <p>Designed the air-conditioning system of a 2,875 ft&sup2; restaurant twice, once with conventional ventilation and once with a 2,000 cfm energy recovery ventilation (ERV) system, and compared their energy use and cost. The ERV cut the load on the air conditioners by about 20% and annual energy use by 14.8%, with a payback of 7.5 to 10 years depending on operating hours.</p>
+          <ul class="tags"><li>ERV</li><li>Indoor air quality</li><li>HVAC design</li><li>Techno-economic analysis</li></ul>
+          <p class="project-links"><a href="https://doi.org/10.5281/zenodo.25462654" target="_blank" rel="noopener">Read the paper</a></p>
+        </article>
+        <article class="project pc-10">
           <button type="button" class="project-img fit" aria-label="View larger image: Illustration of turning plastic waste into usable energy"><img src="projects/plastic-waste-to-energy.svg" alt="Illustration of turning plastic waste into usable energy" loading="lazy"></button>
           <h3>Plastic waste to energy prototype</h3>
           <p class="meta">Undergraduate project, 2019, first place</p>
@@ -780,6 +790,7 @@ footer {
       <ul class="pubs">
         <li>Kharal, B. K., et al. (2026). Energy-Saving Potential of Sustainable Energy Building Upgrades at Safety Rest Areas in Minnesota. <cite>ASHRAE Winter Conference</cite>, Las Vegas, NV. <a href="https://doi.org/10.63044/w26xia148" target="_blank" rel="noopener">doi.org/10.63044/w26xia148</a></li>
         <li>Kharal, B. K., et al. (2025). Development of a Multi-Source Heat Pump System Using EnergyPlus/Modelica Co-Simulation Framework for Residential Buildings. <cite>ASHRAE Annual Conference</cite>, Phoenix, AZ. <a href="https://doi.org/10.63044/s25dev35" target="_blank" rel="noopener">doi.org/10.63044/s25dev35</a></li>
+        <li>Kharal, B. K. (2026). Energy Management and Indoor Air Quality Improvement with Energy Recovery Ventilation: A Techno-Economic Case Study of a Restaurant in Kathmandu, Nepal. Undergraduate seminar paper, Tribhuvan University. <cite>Zenodo</cite>. <a href="https://doi.org/10.5281/zenodo.25462654" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25462654</a></li>
         <li>Kharal, B. K. Energy Recovery Ventilation. <cite>Industrial Vision</cite>, Vol. 8.</li>
       </ul>
 
@@ -793,7 +804,7 @@ footer {
         <li>M.S. thesis defense: <cite>Field-Measurement-Based EnergyPlus Model Calibration and Its Application to Multi-Source Heat Pump Performance Evaluation in a Residential Building</cite>. North Dakota State University, July 2026. <a href="https://www.proquest.com/docview/3403401847" target="_blank" rel="noopener">Read the thesis on ProQuest</a></li>
         <li>Department seminar on digital twins with co-simulation. NDSU Department of Civil, Construction and Environmental Engineering, April 2026.</li>
         <li>Oral presentation, 2025 ASHRAE Annual Conference, Phoenix, AZ, June 2025.</li>
-        <li>Seminar paper: Energy Management and Indoor Air Quality Improvement with Energy Recovery Ventilation.</li>
+        <li>Undergraduate seminar: <cite>Energy Management and Indoor Air Quality Improvement with Energy Recovery Ventilation</cite>. Department of Industrial Engineering, Thapathali Campus, Tribhuvan University, June 2022. <a href="https://doi.org/10.5281/zenodo.25463600" target="_blank" rel="noopener">Seminar report</a></li>
       </ul>
 
       <h3 class="list-title">Conferences attended</h3>
@@ -943,7 +954,7 @@ footer {
 
 <footer>
   <p>Bal Krishna Kharal</p>
-  <p class="updated">Last updated: <time datetime="2026-12-16">December 16, 2026</time></p>
+  <p class="updated">Last updated: <time datetime="2026-12-22">December 22, 2026</time></p>
   <p class="copyright">&copy; 2026 Bal Krishna Kharal. All rights reserved. The text, images, and code on this website may not be copied or reused without permission.</p>
 </footer>
 <script>
@@ -1333,6 +1344,8 @@ footer {
       { file: 'projects/residential-energy-model.png', caption: 'Energy model of the occupied house used for field-measurement-based calibration' }
     ],
     [
+      { file: 'projects/erv-design-baseline.png', caption: 'Restaurant air-conditioning design in Kathmandu with conventional ventilation: four 5 TR ducted units (undergraduate seminar)' },
+      { file: 'projects/erv-design-with-erv.png', caption: 'The same restaurant with integrated energy recovery ventilators (2,000 cfm), cutting annual cooling energy by 14.8% (undergraduate seminar)' },
       { file: 'projects/rest-area-trnsys-model.png', caption: 'TRNSYS models of a Minnesota rest area: (a) baseline gas furnace system and (b) upgrade with a ground-source heat pump, heat recovery ventilation, and solar water heating' },
       { file: 'projects/modelica-model.png', caption: 'Modelica model of the multi-source heat pump system, linked to an EnergyPlus building model' },
       { file: 'projects/openstudio-model.jpg', caption: 'HVAC system layout in OpenStudio for the high school energy model' }
